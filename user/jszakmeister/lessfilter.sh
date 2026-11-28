@@ -59,7 +59,7 @@ format_json()
 {
     if has_executable jaq
     then
-        jaq --color=never . < "$1" | colorize -l json
+        jaq --monochrome-output . < "$1" | colorize -l json
     elif has_executable jq
     then
         jq . < "$1" | colorize -l json
